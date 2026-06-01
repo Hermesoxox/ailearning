@@ -106,3 +106,8 @@ venv.bak/
 # mypy
 .mypy_cache/
 node_modules
+
+# AFCI CNN host-test binaries
+edge_ai/afci_cnn/f28p55/pc_test
+edge_ai/afci_cnn/f28p55/pc_pipeline_test
+*.o
